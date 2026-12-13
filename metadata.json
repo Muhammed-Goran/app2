@@ -1,0 +1,6 @@
+{
+  "name": "LithoNest — Deterministic Marble Slab Cutting & CAD Nesting",
+  "description": "Deterministic 2D cutting pattern optimizer and CAD nesting software for marble, granite, and stone slabs. Supports SVG and AutoCAD DXF imports, quick geometric templates, saw kerf margins, and maximum usable remnant optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
